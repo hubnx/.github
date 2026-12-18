@@ -7,6 +7,7 @@ Hub Nexus (HubNX, Inc.) builds [hubnx.com](https://www.hubnx.com) and these open
 | [hubnx Agent](https://github.com/hubnx/agent) | A personal AI agent for your computer that asks before it acts | [agent.hubnx.com](https://agent.hubnx.com) | AGPL-3.0 |
 | [hubnx Video](https://github.com/hubnx/video) | A free editor for talking videos, with local AI | [video.hubnx.com](https://video.hubnx.com) | AGPL-3.0 |
 | [hubnx Music](https://github.com/hubnx/music) | Full songs with vocals, made on your own computer | [music.hubnx.com](https://music.hubnx.com) | AGPL-3.0 |
+| [hubnx Router](https://github.com/hubnx/router) | Lets the people using your app bring their own AI, free ways in included, with no server in between | | MIT |
 | [web-parts](https://github.com/hubnx/web-parts) | Parts our apps share: a feedback form, pop-ups and open-source licence pages | | MIT |
 
 Found a bug, or want something an app doesn't do yet? Open an issue in that app's repository.
